@@ -1,0 +1,25 @@
+﻿#pragma once 
+
+#include <QApplication>
+#include <QMainWindow>
+#include <QHBoxLayout>
+#include <QWidget>
+#include <QLabel>
+#include <QTreeView>
+#include <QPixmap>
+#include <QPainter>
+#include <QPoint>
+#include <QColor>
+#include <QColorDialog>
+#include <QActionGroup>
+#include <QMouseEvent>
+#include <QPaintEvent>
+#include <QKeyEvent>
+#include <QResizeEvent>
+#include <QFile>
+#include <QFileDialog>
+#include <QTreeWidget>
+#include <QTreeWidgetItem>
+#include <QHeaderView>
+#include <QDebug>
+#include <vector>

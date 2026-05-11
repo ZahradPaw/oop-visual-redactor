@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="images">
+    <file>redo.png</file>
+    <file>undo.png</file>
+    <file>save.png</file>
+    <file>upload.png</file>
+    <file>group.png</file>
+    <file>ungroup.png</file>
+    <file>paint.png</file>
+    <file>bin.png</file>
+    <file>circle.png</file>
+    <file>square.png</file>
+    <file>triangle.png</file>
+	<file>arrow.png</file>
+  </qresource>
+</RCC>
